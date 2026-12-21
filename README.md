@@ -7,11 +7,7 @@
 
 
 
-<p align="center">
-  <img src="images/thumbnail.png" alt="Artist's concept of GJ 1214 b" width="360">
-</p>
-
-<p align="center"><em>AI-generated artist's concept — not a real photograph. See the report for actual JWST MIRI data.</em></p>
+**Analysis figure:** [Quantitative observational-analysis diagnostic](figures/gj1214b_day_night_temperature.png).
 
 The archetypal "flat spectrum" mini-Neptune, hidden behind clouds or haze
 through more than a decade of transmission spectroscopy. This repo uses
