@@ -1,0 +1,185 @@
+{
+  "inputBlob": "0d0308715c835cc4aacd5fd456336222fecb33cd",
+  "n": 14,
+  "negativeNightLower": 4,
+  "checks": [
+    "18-column finite schema",
+    "positive uncertainties",
+    "day synthetic 500 K recovery",
+    "night synthetic 500 K recovery"
+  ],
+  "results": {
+    "day": {
+      "baseline": {
+        "T": 572,
+        "chi2": 41.20621629706506,
+        "dof": 13,
+        "interval": [
+          567,
+          576
+        ]
+      },
+      "variants": [
+        {
+          "label": "center asymmetric",
+          "T": 572,
+          "chi2": 41.20621629706506,
+          "dof": 13,
+          "interval": [
+            567,
+            576
+          ]
+        },
+        {
+          "label": "bin integrated asymmetric",
+          "T": 572,
+          "chi2": 40.92732799724222,
+          "dof": 13,
+          "interval": [
+            568,
+            576
+          ]
+        },
+        {
+          "label": "symmetric equicorrelation",
+          "rho": 0,
+          "T": 572,
+          "chi2": 41.47513475076376,
+          "dof": 13,
+          "interval": [
+            568,
+            576
+          ]
+        },
+        {
+          "label": "symmetric equicorrelation",
+          "rho": 0.25,
+          "T": 555,
+          "chi2": 50.32431536947996,
+          "dof": 13,
+          "interval": [
+            547,
+            564
+          ]
+        },
+        {
+          "label": "symmetric equicorrelation",
+          "rho": 0.5,
+          "T": 539,
+          "chi2": 68.31145086799143,
+          "dof": 13,
+          "interval": [
+            529,
+            548
+          ]
+        }
+      ],
+      "loo": [
+        573,
+        573,
+        574,
+        576,
+        574,
+        572,
+        573,
+        569,
+        572,
+        569,
+        569,
+        569,
+        569,
+        570
+      ],
+      "looRange": [
+        569,
+        576
+      ]
+    },
+    "night": {
+      "baseline": {
+        "T": 476,
+        "chi2": 50.707829201338306,
+        "dof": 13,
+        "interval": [
+          468,
+          484
+        ]
+      },
+      "variants": [
+        {
+          "label": "center asymmetric",
+          "T": 476,
+          "chi2": 50.707829201338306,
+          "dof": 13,
+          "interval": [
+            468,
+            484
+          ]
+        },
+        {
+          "label": "bin integrated asymmetric",
+          "T": 477,
+          "chi2": 50.603480212103165,
+          "dof": 13,
+          "interval": [
+            469,
+            485
+          ]
+        },
+        {
+          "label": "symmetric equicorrelation",
+          "rho": 0,
+          "T": 471,
+          "chi2": 54.818355490101915,
+          "dof": 13,
+          "interval": [
+            463,
+            479
+          ]
+        },
+        {
+          "label": "symmetric equicorrelation",
+          "rho": 0.25,
+          "T": 476,
+          "chi2": 72.86239732712065,
+          "dof": 13,
+          "interval": [
+            463,
+            489
+          ]
+        },
+        {
+          "label": "symmetric equicorrelation",
+          "rho": 0.5,
+          "T": 480,
+          "chi2": 109.05655810056737,
+          "dof": 13,
+          "interval": [
+            467,
+            493
+          ]
+        }
+      ],
+      "loo": [
+        476,
+        478,
+        478,
+        482,
+        482,
+        486,
+        480,
+        471,
+        472,
+        474,
+        467,
+        472,
+        475,
+        476
+      ],
+      "looRange": [
+        467,
+        486
+      ]
+    }
+  }
+}
