@@ -268,6 +268,22 @@ footer a:hover { color: var(--accent); }
     </ol>
   </section>
 
+  <section id="phase-offsets">
+    <h2>Does the peak phase change with wavelength?</h2>
+    <p>A single offset gives χ² = 109.61 for 13 degrees of freedom under diagonal errors. Adding 10.14° independent uncertainty per bin takes the constant model to p = 0.05. The error floor is an assumption in a sensitivity test.</p>
+    <figure>
+      <img style="max-width:100%;height:auto" src="research/phase-offset/phase_offset.svg" alt="The 14 MIRI phase-offset measurements, an achromatic fit, and a log-scale sensitivity plot for four covariance assumptions." />
+      <figcaption>Phase offsets and marginal errors from one published MIRI reduction. Negative offsets precede the secondary eclipse.</figcaption>
+    </figure>
+    <div id="phase-explorer" hidden>
+      <label>Assumed adjacent correlation <select id="phase-rho"><option>-0.25</option><option selected>0</option><option>0.35</option><option>0.7</option></select></label>
+      <label>Additional error (degrees) <input id="phase-floor" type="range" min="0" max="30" step="1" value="0" /></label>
+      <p id="phase-result" aria-live="polite"></p>
+    </div>
+    <p><a href="research/phase-offset/phase_offset.pdf">Figure PDF</a> · <a href="research/phase-offset/phase_offset.png">300 DPI PNG</a> · <a href="research/phase-offset/covariance_sensitivity.csv">Covariance grid</a> · <a href="research/phase-offset/pair_contrasts.csv">All pair contrasts</a> · <a href="https://github.com/Biswajit1999/gj1214b-exoplanet-report/tree/master/research/phase-offset">Methods and limitations</a></p>
+  </section>
+  <script defer src="research/phase-offset/explorer.js"></script>
+
   <footer>
   <p><a href="evidence.html" style="color:inherit;text-decoration:underline">Browse research evidence and downloads</a></p>
 

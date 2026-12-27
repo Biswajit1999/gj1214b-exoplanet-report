@@ -76,6 +76,15 @@ automatically on every push via GitHub Actions; run locally with:
 pytest tests/ -v
 ```
 
+## Are the MIRI phase offsets wavelength-independent?
+
+A separate [phase-offset audit](research/phase-offset/README.md) compares
+the 14 published values. The achromatic fit gives **χ² = 109.61 for 13
+dof** under diagonal errors. About **10.14°** of additional independent
+uncertainty per bin takes that fit to p = 0.05. The results include all 91
+pair contrasts with simultaneous intervals and 124 assumed error models.
+The audit uses published summaries from one JWST visit.
+
 ## What the numbers show
 
 14 wavelength bins, 5.1-12.0 microns. This page's weighted-mean brightness
