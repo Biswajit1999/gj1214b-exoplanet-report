@@ -197,24 +197,38 @@ footer a:hover { color: var(--accent); }
   "image": "https://biswajit1999.github.io/gj1214b-exoplanet-report/figures/gj1214b_day_night_temperature.png"
 }
   </script>
+<style>
+/* Research-first report: retain existing figures, remove the decorative masthead. */
+.hero.research-masthead{display:block;min-height:0;isolation:auto;overflow:visible;background:none!important;border-bottom:1px solid var(--line,#c9d0d5);padding:2.6rem 0 1.6rem;margin:0;text-align:left;color:var(--text,inherit)}
+.hero.research-masthead::before,.hero.research-masthead::after{display:none!important}
+.hero.research-masthead h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(2.2rem,6vw,4rem);line-height:1.04;letter-spacing:-.04em;margin:.45rem 0 .75rem;color:inherit}
+.hero.research-masthead .scope-line{font-size:.92rem;color:var(--muted,inherit);margin:0;letter-spacing:0;text-transform:none}
+.hero.research-masthead .research-question{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.25rem,3vw,1.8rem);line-height:1.3;margin:0 0 .75rem;color:inherit;font-weight:400}
+.hero.research-masthead .result-lead{font-size:1.05rem;line-height:1.65;max-width:76ch;margin:0;color:inherit}
+#rd-20270101{margin:1.8rem 0 3.2rem;padding:0 0 1.6rem;border-bottom:1px solid var(--line,#c9d0d5);background:none;box-shadow:none;border-radius:0}
+#rd-20270101 h2{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:1.45rem;margin:0 0 .75rem}
+#rd-20270101 .table-scroll{overflow:auto;max-width:100%;margin:1rem 0;border-top:2px solid currentColor;border-bottom:1px solid currentColor}
+#rd-20270101 table{width:100%;border-collapse:collapse;font-size:.88rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+#rd-20270101 th,#rd-20270101 td{text-align:right;padding:.55rem .7rem;border-bottom:1px solid var(--line,#c9d0d5)}
+#rd-20270101 th{font-weight:600;white-space:normal;vertical-align:bottom;background:transparent;color:inherit}
+#rd-20270101 td:first-child,#rd-20270101 th:first-child{text-align:left}
+#rd-20270101 tr:last-child td{border-bottom:0}
+#rd-20270101 .boundary{border-left:3px solid var(--accent,#526b80);padding-left:.9rem;max-width:77ch}
+#rd-20270101 .evidence-links{font-size:.88rem;line-height:1.6;overflow-wrap:anywhere}
+.reveal,.intro{opacity:1!important;transform:none!important;transition:none!important}
+.card,.figure{box-shadow:none!important;transition:none!important}.card:hover,.figure:hover{transform:none!important;box-shadow:none!important}
+@media(max-width:600px){.hero.research-masthead{padding-top:1.7rem}#rd-20270101 th,#rd-20270101 td{padding:.45rem .5rem}}
+</style>
 </head>
 <body>
 <div class="wrap">
-  <header class="hero">
-    <p class="kicker">Exoplanet Atmosphere Report · JWST MIRI Phase Curve</p>
-    <h1>GJ 1214 b</h1>
-    <p class="tagline">The archetypal "flat spectrum" mini-Neptune — its transmission spectrum has stayed stubbornly featureless through more than a decade of HST and Spitzer observations, hidden behind thick clouds or haze. A full-orbit JWST MIRI phase curve took a different approach: measuring its thermal emission, day and night, instead of trying to see through the haze in transit.</p>
-    <div class="badges">
-      <span class="badge">Transit-discovered, 2009</span>
-      <span class="badge">NASA Exoplanet Archive parameters</span>
-      <span class="badge">JWST MIRI phase-curve spectrum, 14 wavelength bins (Kempton et al. 2023)</span>
-    </div>
-  </header>
+  <header class="hero research-masthead"><p class="scope-line">JWST MIRI Phase Curve · Biswajit Jana</p><h1>GJ 1214 b</h1><p class="research-question">Where does the published nightside flux lose a positive lower bound?</p><p class="result-lead">4 of 14 wavelength bins have a non-positive lower nightside flux bound.</p></header>
+<section id="rd-20270101" aria-labelledby="rd-title"><h2 id="rd-title">Numerical evidence</h2><p>Use tabulated median and lower error of nightside planet/star flux; compute lower bound, retaining negative values rather than clipping. Compare with the dayside flux per bin.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Numerical evidence table"><table><thead><tr><th scope="col">Wavelength midpoint (µm)</th><th scope="col">Nightside flux (ppm)</th><th scope="col">Lower bound (ppm)</th><th scope="col">Night/day flux ratio</th><th scope="col">Positive lower bound</th></tr></thead><tbody><tr><th scope="row">5.282</th><td>71.08</td><td>10.7</td><td>0.532</td><td>yes</td></tr><tr><th scope="row">5.749</th><td>33.06</td><td>-15.85</td><td>0.18</td><td>no</td></tr><tr><th scope="row">6.241</th><td>52.05</td><td>2.63</td><td>0.229</td><td>yes</td></tr><tr><th scope="row">6.758</th><td>10.59</td><td>-34.85</td><td>0.044</td><td>no</td></tr><tr><th scope="row">7.252</th><td>17.32</td><td>-34.86</td><td>0.053</td><td>no</td></tr><tr><th scope="row">7.746</th><td>33.04</td><td>-12.36</td><td>0.078</td><td>no</td></tr><tr><th scope="row">8.255</th><td>206.37</td><td>159.83</td><td>0.435</td><td>yes</td></tr><tr><th scope="row">8.762</th><td>452.44</td><td>384.49</td><td>0.717</td><td>yes</td></tr><tr><th scope="row">9.253</th><td>396.8</td><td>344.85</td><td>0.657</td><td>yes</td></tr><tr><th scope="row">9.742</th><td>435.91</td><td>364.95</td><td>0.575</td><td>yes</td></tr><tr><th scope="row">10.239</th><td>690.89</td><td>611.54</td><td>0.784</td><td>yes</td></tr><tr><th scope="row">10.742</th><td>595.99</td><td>513.09</td><td>0.62</td><td>yes</td></tr><tr><th scope="row">11.248</th><td>631.59</td><td>510.46</td><td>0.538</td><td>yes</td></tr><tr><th scope="row">11.747</th><td>609.87</td><td>452.56</td><td>0.517</td><td>yes</td></tr></tbody></table></div><p class="boundary"><strong>Interpretation:</strong> Intervals are marginal reported uncertainties. Ratios are descriptive, not temperature ratios or bolometric redistribution estimates.</p><p class="evidence-links"><a href="data/miri_phasecurve_spectral_results.txt">Retained input data</a> · <a href="research/rd_20270101.py">Reproduce with Python</a> · Input blob <code>0d0308715c83</code> · Executed 1 January 2027</p></section>
 
   <p class="muted"><a href="figures/gj1214b_day_night_temperature.png">View the quantitative observational-analysis diagnostic</a>.</p>
 
   <section>
-    <h2>The planet, in numbers</h2>
+    <h2>System parameters</h2>
     <p class="muted">Queried live from the NASA Exoplanet Archive TAP service (<code>pscomppars</code>).</p>
     <table class="params">
       <tr><th>Radius</th><td>2.73 Earth radii</td></tr>
